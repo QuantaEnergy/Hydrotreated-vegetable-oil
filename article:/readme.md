@@ -1,1 +1,2 @@
-https://carbuzz.com/stellantis-vegetable-oil-powering-diesels/
+- https://carbuzz.com/stellantis-vegetable-oil-powering-diesels/
+- https://carbuzz.com/bmw-diesel-vegetable-oil-factory/
